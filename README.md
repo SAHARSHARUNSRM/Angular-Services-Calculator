@@ -1,59 +1,78 @@
-# CalculatorApp
+# 🧮 Angular Calculator (Service-Based Architecture)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.22.
+**📅 Date:** 1st April 2026
 
-## Development server
+---
 
-To start a local development server, run:
+## 📘 Problem Statement
 
-```bash
-ng serve
-```
+You are required to design and develop a working calculator application using Angular. The application must be capable of performing basic arithmetic operations.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+A key constraint of this task is that **no calculation logic should be implemented at the component level**. All computational operations must be handled through a dedicated Angular service.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🎯 Objective
 
-```bash
-ng generate component component-name
-```
+The goal of this assignment is to:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+* Understand **separation of concerns** in Angular
+* Learn how to use **services for business logic**
+* Implement **dependency injection**
+* Build a functional UI that interacts with backend logic cleanly
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+## ⚙️ Features Implemented
 
-To build the project run:
+* Display current result dynamically
+* Perform arithmetic operations:
 
-```bash
-ng build
-```
+  * Addition (+)
+  * Subtraction (−)
+  * Multiplication (×)
+  * Division (÷)
+* Clear/reset functionality
+* Input-based number entry
+* Error handling for division by zero
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## 🧱 Architecture Overview
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+### 📌 Component (UI Layer)
 
-```bash
-ng test
-```
+* Handles user interactions (button clicks)
+* Takes input from the user
+* Displays results
+* Delegates all calculations to the service
 
-## Running end-to-end tests
+### 📌 Service (Logic Layer)
 
-For end-to-end (e2e) testing, run:
+* Contains all arithmetic operations
+* Maintains the current calculator state
+* Ensures reusability and clean code structure
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 🔄 Working Flow
 
-## Additional Resources
+1. User enters a number in the input field
+2. User clicks an operation button (e.g., +, −, ×, ÷)
+3. Component calls the corresponding method in the service
+4. Service performs the calculation and returns the result
+5. Component updates the UI with the new value
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## ✅ Key Learnings
+
+* Importance of **modular design in Angular**
+* Using **services to isolate business logic**
+* Benefits of **dependency injection**
+* Writing cleaner, maintainable, and testable code
+
+
+
+## 🏁 Conclusion
+
+This project successfully demonstrates how Angular services can be used to manage business logic while keeping components focused on presentation and interaction. The implementation adheres strictly to the problem constraints and showcases clean architectural practices.
